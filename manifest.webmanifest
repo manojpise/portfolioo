@@ -1,0 +1,16 @@
+{
+  "name": "Manoj Pise — Software Development Engineer",
+  "short_name": "Manoj Pise",
+  "description": "Interactive macOS Finder-style portfolio of Manoj Pise, Software Development Engineer in Pune, India. Public projects from github.com/manojpise.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07090d",
+  "theme_color": "#080a10",
+  "icons": [
+    {
+      "src": "assets/icons/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

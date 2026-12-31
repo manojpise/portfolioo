@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1116 206" preserveAspectRatio="none" fill="#f7f8fa">
+  <title>Manoj Pise</title>
+  <path d="M0 206V0h165q11 0 11 11v195h-36V32h-34v174H70V32H36v174Z"/>
+  <path transform="translate(192)" fill-rule="evenodd" d="M0 206V11Q0 0 11 0h84q11 0 11 11v195H70v-83H36v83ZM36 32v60h34V32Z"/>
+  <path transform="translate(314)" d="M0 206V0h38l37 128V0h33v206H70L33 79v127Z"/>
+  <path transform="translate(438)" fill-rule="evenodd" d="M0 11Q0 0 11 0h84q11 0 11 11v184q0 11-11 11H11q-11 0-11-11ZM36 32v142h34V32Z"/>
+  <path transform="translate(560)" d="M0 121h36v53h34V0h36v195q0 11-11 11H11q-11 0-11-11Z"/>
+  <path transform="translate(720)" fill-rule="evenodd" d="M0 206V0h95q11 0 11 11v101q0 11-11 11H36v83ZM36 32v60h34V32Z"/>
+  <path d="M842 0h36v206h-36Z"/>
+  <path transform="translate(894)" d="M0 138h36v36h34v-55H11Q0 119 0 108V11Q0 0 11 0h84q11 0 11 11v57H70V32H36v55h59q11 0 11 11v97q0 11-11 11H11q-11 0-11-11Z"/>
+  <path transform="translate(1016)" d="M0 206V0h100v32H36v55h57v31H36v56h64v32Z"/>
+</svg>

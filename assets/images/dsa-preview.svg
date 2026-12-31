@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700">
+  <title>Binary search tree traversal in Java</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#0b1120"/>
+      <stop offset="1" stop-color="#161c2c"/>
+    </linearGradient>
+    <circle id="node" r="42" fill="#0d1e38" stroke="#619df9" stroke-width="3"/>
+  </defs>
+  <rect width="1200" height="700" rx="24" fill="url(#bg)"/>
+  <g fill="#0a0f1a" stroke="#313e57" stroke-width="2">
+    <rect x="32" y="32" width="1136" height="64" rx="14"/>
+    <rect x="32" y="120" width="668" height="548" rx="14"/>
+    <rect x="724" y="120" width="444" height="548" rx="14"/>
+  </g>
+  <g font-family="monospace" fill="#e5eaf6">
+    <circle cx="68" cy="64" r="7" fill="#689fff"/>
+    <text x="94" y="72" font-size="22">Data structures / Binary search tree</text>
+    <text x="1136" y="71" text-anchor="end" font-size="18" fill="#87cfff">JAVA</text>
+    <path d="M366 217 210 367 126 520M210 367 288 520M366 217 522 367 444 520M522 367 606 520" fill="none" stroke="#355798" stroke-width="4"/>
+    <g text-anchor="middle" font-size="28">
+      <use href="#node" x="366" y="217"/><text x="366" y="227">8</text>
+      <use href="#node" x="210" y="367"/><text x="210" y="377">4</text>
+      <use href="#node" x="522" y="367"/><text x="522" y="377">12</text>
+      <use href="#node" x="126" y="520"/><text x="126" y="530">2</text>
+      <use href="#node" x="288" y="520"/><text x="288" y="530">6</text>
+      <use href="#node" x="444" y="520"/><text x="444" y="530">10</text>
+      <use href="#node" x="606" y="520"/><text x="606" y="530">14</text>
+    </g>
+    <g font-size="20">
+      <text x="766" y="187" fill="#95c1ff">Inorder traversal</text>
+      <text x="766" y="267" fill="#c7a2ff">void visit(Node n) {</text>
+      <text x="790" y="312">if (n == null) return;</text>
+      <text x="790" y="357">visit(n.left);</text>
+      <text x="790" y="402" fill="#56e0bc">print(n.value);</text>
+      <text x="790" y="447">visit(n.right);</text>
+      <text x="766" y="492" fill="#c7a2ff">}</text>
+      <text x="766" y="601" fill="#56e0bc">Time complexity O(n)</text>
+      <text x="366" y="628" text-anchor="middle" fill="#56e0bc">2 → 4 → 6 → 8 → 10 → 12 → 14</text>
+    </g>
+  </g>
+</svg>

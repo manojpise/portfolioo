@@ -1,0 +1,672 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Manoj Pise — Software Development Engineer</title>
+  <meta name="description"
+    content="Interactive macOS Finder-style portfolio of Manoj Pise, Software Development Engineer in Pune, India. Public personal projects from github.com/manojpise.">
+  <meta name="theme-color" content="#080a10">
+  <link rel="canonical" href="https://manojpise.netlify.app/">
+  <meta property="og:title" content="Manoj Pise — Software Development Engineer">
+  <meta property="og:description"
+    content="Personal open-source projects from github.com/manojpise, work experience, skills, and IJDSAI publication.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://manojpise.netlify.app/">
+  <meta property="og:image" content="assets/images/summit.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Manoj Pise — Software Development Engineer">
+  <meta name="twitter:description"
+    content="Software Development Engineer in Pune, India. Personal projects on github.com/manojpise.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Manoj Pise",
+    "jobTitle": "Software Development Engineer",
+    "url": "https://manojpise.netlify.app/",
+    "email": "mailto:er.manojpise@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "Pune", "addressRegion": "Maharashtra", "addressCountry": "IN" },
+    "worksFor": { "@type": "Organization", "name": "Bitmapper Integration Technology" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Savitribai Phule Pune University" },
+    "sameAs": [
+      "https://github.com/manojpise",
+      "https://linkedin.com/in/manojpise",
+      "https://medium.com/@manojpise",
+      "https://leetcode.com/manojpise"
+    ]
+  }
+  </script>
+  <link rel="preload" href="assets/images/summit.webp" as="image" type="image/webp" fetchpriority="high">
+  <link rel="preload" href="assets/fonts/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <script defer src="js/data.js"></script>
+  <script defer src="js/app.js"></script>
+</head>
+
+<body class="is-locked">
+  <!-- Crisp UI Icon Sprite -->
+  <svg class="svg-defs" aria-hidden="true" focusable="false">
+    <symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+      stroke-linejoin="round">
+      <path d="M3 10.5 12 3l9 7.5" />
+      <path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5" />
+    </symbol>
+    <symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+      stroke-linejoin="round">
+      <circle cx="12" cy="8" r="4" />
+      <path d="M4.5 20a7.5 7.5 0 0 1 15 0" />
+    </symbol>
+    <symbol id="i-briefcase" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+      stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="7" width="18" height="13" rx="2.5" />
+      <path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2" />
+    </symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+      stroke-linejoin="round">
+      <rect x="2.5" y="4.5" width="19" height="15" rx="2.5" />
+      <path d="m3.5 6.5 8.5 6.5 8.5-6.5" />
+    </symbol>
+    <symbol id="i-chev-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+      stroke-linecap="round" stroke-linejoin="round">
+      <path d="m14.5 6-6 6 6 6" />
+    </symbol>
+    <symbol id="i-chev-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+      stroke-linecap="round" stroke-linejoin="round">
+      <path d="m9.5 6 6 6-6 6" />
+    </symbol>
+    <symbol id="i-chev-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+      stroke-linecap="round" stroke-linejoin="round">
+      <path d="m6 9 6 6 6-6" />
+    </symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+      stroke-linejoin="round">
+      <rect x="3.5" y="3.5" width="7" height="7" rx="1.8" />
+      <rect x="13.5" y="3.5" width="7" height="7" rx="1.8" />
+      <rect x="3.5" y="13.5" width="7" height="7" rx="1.8" />
+      <rect x="13.5" y="13.5" width="7" height="7" rx="1.8" />
+    </symbol>
+    <symbol id="i-list" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round">
+      <path d="M8.5 6.5h12M8.5 12h12M8.5 17.5h12M4 6.5h.01M4 12h.01M4 17.5h.01" />
+    </symbol>
+    <symbol id="i-filter" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+      stroke-linecap="round">
+      <path d="M4 6.5h16M7 12h10M10.5 17.5h3" />
+    </symbol>
+    <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+      stroke-linecap="round">
+      <circle cx="10.8" cy="10.8" r="6.8" />
+      <path d="m19.5 19.5-3.8-3.8" />
+    </symbol>
+    <symbol id="i-sidebar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+      stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="4" width="18" height="16" rx="3" />
+      <path d="M9.5 4v16" />
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+      stroke-linejoin="round">
+      <path d="m5 12.5 4.5 4.5L19 7.5" />
+    </symbol>
+    <symbol id="i-video" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+      stroke-linejoin="round">
+      <rect x="2.5" y="6" width="13.5" height="12" rx="2.5" />
+      <path d="m16 10 5.5-3v10L16 14" />
+    </symbol>
+    <symbol id="i-github" viewBox="0 0 24 24" fill="currentColor">
+      <path
+        d="M12 .8a11.2 11.2 0 0 0-3.54 21.82c.56.1.76-.24.76-.54v-2.08c-3.11.68-3.77-1.32-3.77-1.32-.51-1.29-1.24-1.64-1.24-1.64-1.02-.7.08-.68.08-.68 1.12.08 1.71 1.16 1.71 1.16 1 1.71 2.62 1.22 3.26.93.1-.72.39-1.22.71-1.5-2.48-.28-5.1-1.24-5.1-5.53 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.97 0 0 .94-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.14-1.45 3.08-1.15 3.08-1.15.61 1.55.23 2.69.11 2.97.72.78 1.15 1.78 1.15 3 0 4.3-2.62 5.24-5.11 5.52.4.35.76 1.03.76 2.08v3.08c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z" />
+    </symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24" fill="currentColor">
+      <path
+        d="M19.5 3h-15A1.5 1.5 0 0 0 3 4.5v15A1.5 1.5 0 0 0 4.5 21h15a1.5 1.5 0 0 0 1.5-1.5v-15A1.5 1.5 0 0 0 19.5 3ZM8.4 18.2H5.8V9.8h2.6v8.4ZM7.1 8.7a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3Zm11.1 9.5h-2.6v-4.1c0-1 0-2.2-1.4-2.2s-1.6 1.1-1.6 2.2v4.1H10V9.8h2.5v1.15h.03c.35-.66 1.2-1.35 2.47-1.35 2.64 0 3.2 1.74 3.2 4v4.6Z" />
+    </symbol>
+    <symbol id="i-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+      stroke-linejoin="round">
+      <path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14" />
+    </symbol>
+    <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+      <path d="M6 6l12 12M18 6 6 18" />
+    </symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+      stroke-linejoin="round">
+      <rect x="9" y="9" width="11" height="11" rx="2" />
+      <path d="M5 15H4.5A1.5 1.5 0 0 1 3 13.5v-9A1.5 1.5 0 0 1 4.5 3h9A1.5 1.5 0 0 1 15 4.5V5" />
+    </symbol>
+    <symbol id="i-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+      stroke-linecap="round" stroke-linejoin="round">
+      <path d="M7 17 17 7M9 7h8v8" />
+    </symbol>
+    <symbol id="i-align-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+      stroke-linecap="round">
+      <path d="M4 6h16M4 10.5h10M4 15h14M4 19.5h8" />
+    </symbol>
+    <symbol id="i-align-center" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+      stroke-linecap="round">
+      <path d="M4 6h16M7 10.5h10M5 15h14M8 19.5h8" />
+    </symbol>
+    <symbol id="i-align-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+      stroke-linecap="round">
+      <path d="M4 6h16M10 10.5h10M6 15h14M12 19.5h8" />
+    </symbol>
+    <symbol id="i-radar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+      stroke-linecap="round">
+      <circle cx="12" cy="12" r="8.5" />
+      <circle cx="12" cy="12" r="4" />
+      <path d="M12 12l5.5-5.5M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2" />
+    </symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+      stroke-linecap="round" stroke-linejoin="round">
+      <path
+        d="M3 8.5A2.5 2.5 0 0 1 5.5 6h2l1.6-2h5.8l1.6 2h2A2.5 2.5 0 0 1 21 8.5v9a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 17.5Z" />
+      <circle cx="12" cy="12.8" r="3.6" />
+    </symbol>
+    <symbol id="i-qr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"
+      stroke-linejoin="round">
+      <rect x="3.5" y="3.5" width="6" height="6" rx="1" />
+      <rect x="14.5" y="3.5" width="6" height="6" rx="1" />
+      <rect x="3.5" y="14.5" width="6" height="6" rx="1" />
+      <path d="M14.5 14.5h2v2h-2zM18.5 14.5h2v2M14.5 18.5h2v2M18.5 18.5h2v2" />
+    </symbol>
+    <symbol id="i-mail-send" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+      stroke-linecap="round" stroke-linejoin="round">
+      <path d="m21 4-9.5 9.5M21 4l-6 17-3.5-7.5L4 10Z" />
+    </symbol>
+    <symbol id="i-grid-wall" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+      stroke-linecap="round">
+      <rect x="3" y="4" width="5.2" height="5" rx="1" />
+      <rect x="9.4" y="4" width="5.2" height="5" rx="1" />
+      <rect x="15.8" y="4" width="5.2" height="5" rx="1" />
+      <rect x="3" y="10.2" width="5.2" height="5" rx="1" />
+      <rect x="9.4" y="10.2" width="5.2" height="5" rx="1" />
+      <rect x="15.8" y="10.2" width="5.2" height="5" rx="1" />
+      <path d="M6 19.5h12" />
+    </symbol>
+    <symbol id="i-crosshair" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"
+      stroke-linecap="round">
+      <circle cx="12" cy="12" r="7.5" />
+      <path d="M12 2.5v4M12 17.5v4M2.5 12h4M17.5 12h4" />
+      <circle cx="12" cy="12" r="1.8" fill="currentColor" stroke="none" />
+    </symbol>
+    <symbol id="i-pulse" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+      stroke-linejoin="round">
+      <path d="M2.5 12h3.5l2.5-6 4 12 2.8-8 1.9 2h4.3" />
+    </symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85"
+      stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 19h16M6.5 15l4-4 3 2.5 4.5-6" />
+      <path d="M15.5 7.5H18V10" />
+    </symbol>
+    <symbol id="i-cloud" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+      stroke-linejoin="round">
+      <path d="M7.5 18h9.5a4 4 0 0 0 .8-7.9A5.5 5.5 0 0 0 7.2 8.7 3.8 3.8 0 0 0 7.5 18Z" />
+      <path d="m12 10.5-2.5 2.5h5L12 15.5" />
+    </symbol>
+    <symbol id="i-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+      stroke-linejoin="round">
+      <path d="M6 3h8l4 4v14a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Z" />
+      <path d="M14 3v4h4M8.5 12.5h7M8.5 16h5" />
+    </symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+      stroke-linecap="round" stroke-linejoin="round">
+      <path d="M5 12h14M13 6l6 6-6 6" />
+    </symbol>
+  </svg>
+
+  <!-- Full-Bleed Desktop Wallpaper -->
+  <div class="wallpaper" aria-hidden="true">
+    <img src="assets/images/summit.webp" width="1983" height="793" alt="" fetchpriority="high" class="wallpaper-img">
+    <div class="wallpaper-scrim"></div>
+    <div class="top-blur-fade"></div>
+    <div class="bottom-blur-fade"></div>
+  </div>
+
+  <!-- ==================== LOCK SCREEN (Realistic OS Entry — Real Data Only) ==================== -->
+  <section class="lock-screen" id="lock-screen" role="region" aria-label="Lock screen">
+    <div class="lock-screen-hit" id="lock-screen-hit">
+      <!-- Quiet Top OS Bar -->
+      <div class="lock-statusbar" aria-hidden="true">
+        <span class="lock-status-left">Pune, India</span>
+        <span class="lock-status-right">
+          <svg class="lock-mini-svg" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="4.5" y="10.5" width="15" height="10" rx="2.8" />
+            <path d="M8 10.5V7.2a4 4 0 0 1 8 0v3.3" />
+          </svg>
+          <span>IST</span>
+        </span>
+      </div>
+
+      <!-- Authentic Upper Clock -->
+      <div class="lock-hero">
+        <span class="lock-date" id="lock-date">Thursday, December 31</span>
+        <span class="lock-time" id="lock-time">13:51</span>
+      </div>
+
+      <!-- Lower Floating Stack: Interactive Notifications + Identity + Slide Track -->
+      <div class="lock-lower">
+        <div class="lock-notifs" role="group" aria-label="Recent GitHub project notifications">
+          <button type="button" class="lock-notif" data-target="proj:ascii-pixel-boomerang" data-title="Ascii Pixel">
+            <span class="lock-notif-icon is-ascii" aria-hidden="true">
+              <svg width="17" height="17"><use href="#i-video" /></svg>
+            </span>
+            <span class="lock-notif-body">
+              <span class="lock-notif-top">
+                <strong>Ascii-Pixel-boomerang</strong>
+                <span>Dec 2026</span>
+              </span>
+              <span class="lock-notif-msg">Python · OpenCV · Pygame ASCII video boomerangs</span>
+            </span>
+          </button>
+          <button type="button" class="lock-notif" data-target="proj:dripform" data-title="DripForm">
+            <span class="lock-notif-icon is-drip" aria-hidden="true">
+              <svg width="17" height="17"><use href="#i-mail-send" /></svg>
+            </span>
+            <span class="lock-notif-body">
+              <span class="lock-notif-top">
+                <strong>DripForm</strong>
+                <span>Live on Vercel</span>
+              </span>
+              <span class="lock-notif-msg">Django · Email drip campaigns &amp; onboarding</span>
+            </span>
+          </button>
+        </div>
+
+        <div class="lock-user">
+          <img src="assets/images/manoj-profile-real.jpg" width="44" height="44" alt="" class="lock-avatar">
+          <div class="lock-identity">
+            <span class="lock-owner">Manoj Pise</span>
+            <span class="lock-role">Software Development Engineer · Bitmapper</span>
+          </div>
+        </div>
+
+        <div class="slide-track" id="slide-track">
+          <span class="slide-fill" id="slide-fill" aria-hidden="true"></span>
+          <span class="slide-label" id="slide-label" aria-hidden="true">Slide to unlock</span>
+          <button type="button" class="slide-knob" id="slide-knob" role="slider"
+            aria-label="Slide right to unlock portfolio"
+            aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <svg class="slide-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m9 6 6 6-6 6" />
+            </svg>
+          </button>
+        </div>
+        <p class="lock-hint" id="lock-hint" aria-live="polite">Click a notification to preview, or slide right to unlock</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== DESKTOP SHELL ==================== -->
+  <div class="desktop-shell" id="desktop-shell">
+    <!-- Top Menu Bar -->
+    <header class="menu-bar" id="menu-bar">
+      <div class="menu-left">
+        <button type="button" class="menu-brand" id="menu-brand" aria-label="Go to Home folder">
+          <strong>Manoj Pise</strong>
+          <span>Pune, India</span>
+        </button>
+      </div>
+
+      <!-- Top-Center Dynamic Island (expands on hover / focus) -->
+      <div class="dynamic-island" id="dynamic-island">
+        <button type="button" class="island-toggle" id="island-toggle" aria-expanded="false"
+          aria-controls="island-panel" aria-label="Profile quick card: SDE at Bitmapper. Activate for contact.">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span class="island-status-text">Bitmapper</span>
+        </button>
+        <div class="island-panel" id="island-panel">
+          <div class="island-profile">
+            <img src="assets/images/manoj-profile-real.jpg" width="54" height="54" alt="Manoj Pise"
+              class="island-avatar">
+            <div class="island-meta">
+              <strong>Manoj Pise</strong>
+              <span>Software Dev Engineer</span>
+            </div>
+          </div>
+          <button type="button" class="island-cta" id="island-contact-btn">
+            <span>Contact</span>
+            <span class="island-cta-muted">Send email</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="menu-right" aria-live="off">
+        <span class="menu-date" id="menu-date">Thu 31 Dec</span>
+        <strong class="menu-time" id="menu-time">11:26</strong>
+      </div>
+    </header>
+
+    <!-- Main Desktop Area -->
+    <main class="desktop-stage" id="desktop-stage">
+      <!-- ==================== MAIN LIQUID-GLASS FINDER WINDOW ==================== -->
+      <section class="finder-window liquid-glass" id="finder-window" aria-labelledby="finder-title">
+        <div class="glass-rim" aria-hidden="true"></div>
+
+        <!-- Mobile Slide-Over Sidebar Backdrop -->
+        <div class="sidebar-scrim" id="sidebar-scrim" aria-hidden="true"></div>
+
+        <!-- Left Sidebar -->
+        <aside class="finder-sidebar" id="finder-sidebar" aria-label="Folder navigation">
+          <div class="sidebar-lights" aria-label="Window controls">
+            <button type="button" class="win-dot win-dot-close" id="finder-close-btn" title="Lock desktop"
+              aria-label="Close Finder and return to lock screen">
+              <span class="dot-glyph" aria-hidden="true">×</span>
+            </button>
+            <button type="button" class="win-dot win-dot-min" id="finder-min-btn" title="Minimize to dock"
+              aria-label="Minimize Finder window to dock">
+              <span class="dot-glyph" aria-hidden="true">−</span>
+            </button>
+            <button type="button" class="win-dot win-dot-max" id="finder-max-btn" title="Toggle expand"
+              aria-label="Maximize or restore Finder window" aria-pressed="false">
+              <span class="dot-glyph" aria-hidden="true">+</span>
+            </button>
+          </div>
+
+          <div class="sidebar-section">
+            <p class="sidebar-heading">Pages</p>
+            <nav class="sidebar-nav" id="sidebar-nav" aria-label="Portfolio sections">
+              <span class="sidebar-active-pill" id="sidebar-active-pill" aria-hidden="true"></span>
+              <button type="button" class="sidebar-link is-active" data-folder="home">
+                <svg width="14" height="14" aria-hidden="true">
+                  <use href="#i-home" />
+                </svg>
+                <span>Home</span>
+              </button>
+              <button type="button" class="sidebar-link" data-folder="about">
+                <svg width="14" height="14" aria-hidden="true">
+                  <use href="#i-user" />
+                </svg>
+                <span>About</span>
+              </button>
+              <button type="button" class="sidebar-link" data-folder="work">
+                <svg width="14" height="14" aria-hidden="true">
+                  <use href="#i-briefcase" />
+                </svg>
+                <span>My Projects</span>
+              </button>
+              <button type="button" class="sidebar-link" data-folder="contact">
+                <svg width="14" height="14" aria-hidden="true">
+                  <use href="#i-mail" />
+                </svg>
+                <span>Contact</span>
+              </button>
+            </nav>
+          </div>
+
+          <div class="sidebar-section sidebar-contact">
+            <p class="sidebar-heading">Contact info</p>
+            <button type="button" class="sidebar-text-link" id="sidebar-email-btn">er.manojpise@gmail.com</button>
+            <a class="sidebar-text-link" href="https://linkedin.com/in/manojpise" target="_blank"
+              rel="noopener noreferrer">LinkedIn profile</a>
+          </div>
+
+          <p class="sidebar-copy">© Manoj Pise 2026</p>
+        </aside>
+
+        <!-- Right Finder Workspace -->
+        <div class="finder-main">
+          <!-- Finder Toolbar -->
+          <div class="finder-toolbar">
+            <div class="toolbar-left">
+              <div class="glass-pill nav-pill">
+                <button type="button" class="mobile-sidebar-toggle" id="mobile-sidebar-toggle"
+                  aria-label="Toggle pages sidebar" aria-expanded="false" aria-controls="finder-sidebar">
+                  <svg width="14" height="14" aria-hidden="true">
+                    <use href="#i-sidebar" />
+                  </svg>
+                </button>
+                <button type="button" class="pill-icon-btn" id="nav-back" aria-label="Back" disabled>
+                  <svg width="14" height="14" aria-hidden="true">
+                    <use href="#i-chev-left" />
+                  </svg>
+                </button>
+                <button type="button" class="pill-icon-btn" id="nav-forward" aria-label="Forward" disabled>
+                  <svg width="14" height="14" aria-hidden="true">
+                    <use href="#i-chev-right" />
+                  </svg>
+                </button>
+              </div>
+              <h1 class="finder-title" id="finder-title" tabindex="-1">Home</h1>
+            </div>
+
+            <div class="toolbar-right">
+              <!-- Grid / List Segmented Toggle -->
+              <div class="glass-pill view-pill" id="view-pill" role="group" aria-label="View mode">
+                <span class="view-thumb" id="view-thumb" aria-hidden="true"></span>
+                <button type="button" class="view-toggle-btn is-active" id="btn-view-grid" aria-pressed="true"
+                  aria-label="Grid view">
+                  <svg width="15" height="15" aria-hidden="true">
+                    <use href="#i-grid" />
+                  </svg>
+                </button>
+                <button type="button" class="view-toggle-btn" id="btn-view-list" aria-pressed="false"
+                  aria-label="List view">
+                  <svg width="15" height="15" aria-hidden="true">
+                    <use href="#i-list" />
+                  </svg>
+                </button>
+              </div>
+
+              <!-- Sort / Filter Dropdown Trigger -->
+              <div class="sort-control">
+                <button type="button" class="glass-pill sort-btn" id="sort-trigger" aria-expanded="false"
+                  aria-haspopup="menu" aria-controls="sort-menu" aria-label="Sort and filter">
+                  <svg width="15" height="15" aria-hidden="true">
+                    <use href="#i-filter" />
+                  </svg>
+                  <svg width="11" height="11" aria-hidden="true">
+                    <use href="#i-chev-down" />
+                  </svg>
+                </button>
+                <div class="sort-menu" id="sort-menu" role="menu" hidden>
+                  <button type="button" class="sort-option" role="menuitemradio" data-sort="name" aria-checked="false">
+                    <span>Name</span>
+                    <svg class="sort-check" width="13" height="13" aria-hidden="true">
+                      <use href="#i-check" />
+                    </svg>
+                  </button>
+                  <button type="button" class="sort-option is-checked" role="menuitemradio" data-sort="date"
+                    aria-checked="true">
+                    <span>Date created</span>
+                    <svg class="sort-check" width="13" height="13" aria-hidden="true">
+                      <use href="#i-check" />
+                    </svg>
+                  </button>
+                  <div class="sort-sep" role="separator"></div>
+                  <p class="sort-group-label" id="filter-label">Filter (Work)</p>
+                  <button type="button" class="sort-option is-checked" role="menuitemradio" data-filter="all"
+                    aria-checked="true">
+                    <span>All items</span>
+                    <svg class="sort-check" width="13" height="13" aria-hidden="true">
+                      <use href="#i-check" />
+                    </svg>
+                  </button>
+                  <button type="button" class="sort-option" role="menuitemradio" data-filter="web" aria-checked="false">
+                    <span>Web &amp; Frontend</span>
+                    <svg class="sort-check" width="13" height="13" aria-hidden="true">
+                      <use href="#i-check" />
+                    </svg>
+                  </button>
+                  <button type="button" class="sort-option" role="menuitemradio" data-filter="python"
+                    aria-checked="false">
+                    <span>Python &amp; Core</span>
+                    <svg class="sort-check" width="13" height="13" aria-hidden="true">
+                      <use href="#i-check" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Search Input Pill -->
+              <div class="glass-pill search-pill">
+                <svg class="search-icon" width="14" height="14" aria-hidden="true">
+                  <use href="#i-search" />
+                </svg>
+                <label class="visually-hidden" for="finder-search">Search current folder</label>
+                <input id="finder-search" type="search" placeholder="Search" autocomplete="off">
+                <button type="button" class="kbd-trigger" id="spotlight-trigger"
+                  aria-label="Open command search (Command+K)">⌘ K</button>
+              </div>
+              <button type="button" class="glass-pill mobile-search-btn" id="mobile-search-btn"
+                aria-label="Search portfolio">
+                <svg width="16" height="16" aria-hidden="true">
+                  <use href="#i-search" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Dynamic Workspace Body -->
+          <div class="finder-content" id="finder-content">
+            <div class="finder-items grid-view" id="finder-items" role="listbox" aria-label="Folder contents"></div>
+            <p class="visually-hidden" id="finder-live" aria-live="polite"></p>
+          </div>
+
+          <!-- Mobile Inline Footer (mirrors folders.framer.photos mobile screenshot) -->
+          <div class="mobile-card-footer" aria-label="Contact summary">
+            <button type="button" class="m-footer-row" id="mobile-email-btn">
+              <svg width="15" height="15" aria-hidden="true">
+                <use href="#i-mail" />
+              </svg>
+              <span>er.manojpise@gmail.com</span>
+            </button>
+            <a class="m-footer-row" href="https://linkedin.com/in/manojpise" target="_blank" rel="noopener noreferrer">
+              <svg width="15" height="15" aria-hidden="true">
+                <use href="#i-linkedin" />
+              </svg>
+              <span>LinkedIn profile</span>
+            </a>
+            <div class="m-footer-bottom">
+              <p>© Manoj Pise 2026</p>
+              <div class="social-circles">
+                <a href="https://github.com/manojpise" target="_blank" rel="noopener noreferrer" class="social-circle"
+                  aria-label="GitHub">
+                  <svg width="16" height="16" aria-hidden="true">
+                    <use href="#i-github" />
+                  </svg>
+                </a>
+                <a href="https://linkedin.com/in/manojpise" target="_blank" rel="noopener noreferrer"
+                  class="social-circle" aria-label="LinkedIn">
+                  <svg width="15" height="15" aria-hidden="true">
+                    <use href="#i-linkedin" />
+                  </svg>
+                </a>
+                <a href="https://leetcode.com/manojpise" target="_blank" rel="noopener noreferrer" class="social-circle"
+                  aria-label="LeetCode">
+                  <svg width="15" height="15" aria-hidden="true">
+                    <use href="#i-code" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Open App Windows Container (non-modal draggable macOS windows, outside <main> stacking context) -->
+    <div class="windows-layer" id="windows-layer"></div>
+
+    <!-- ==================== BOTTOM FLOATING GLASS DOCK ==================== -->
+    <footer class="dock-wrap" aria-label="Quick dock">
+      <!-- Card 1: Profile Pill -->
+      <button type="button" class="dock-card dock-profile liquid-glass-sm" id="dock-profile-btn"
+        aria-label="Open About me">
+        <span class="glass-rim" aria-hidden="true"></span>
+        <img src="assets/images/manoj-profile-real.jpg" width="60" height="60" alt="" class="dock-avatar">
+        <span class="dock-profile-text">
+          <strong>Manoj Pise</strong>
+          <span class="dock-status"><i class="status-dot" aria-hidden="true"></i>Bitmapper · Pune</span>
+        </span>
+      </button>
+
+      <!-- Dynamic Card: Running / Minimized App Windows -->
+      <nav class="dock-card dock-apps liquid-glass-sm" id="dock-apps" aria-label="Open windows" hidden></nav>
+
+      <!-- Card 2: Follow me Social Pill -->
+      <div class="dock-card dock-social liquid-glass-sm" role="group" aria-label="Social links">
+        <span class="glass-rim" aria-hidden="true"></span>
+        <span class="dock-social-label">Follow me</span>
+        <div class="social-circles">
+          <a href="https://github.com/manojpise" target="_blank" rel="noopener noreferrer" class="social-circle"
+            aria-label="GitHub">
+            <svg width="16" height="16" aria-hidden="true">
+              <use href="#i-github" />
+            </svg>
+          </a>
+          <a href="https://linkedin.com/in/manojpise" target="_blank" rel="noopener noreferrer" class="social-circle"
+            aria-label="LinkedIn">
+            <svg width="15" height="15" aria-hidden="true">
+              <use href="#i-linkedin" />
+            </svg>
+          </a>
+          <a href="https://leetcode.com/manojpise" target="_blank" rel="noopener noreferrer" class="social-circle"
+            aria-label="LeetCode">
+            <svg width="15" height="15" aria-hidden="true">
+              <use href="#i-code" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Card 3: Actions Pill -->
+      <div class="dock-card dock-actions liquid-glass-sm">
+        <span class="glass-rim" aria-hidden="true"></span>
+        <a href="https://github.com/manojpise" target="_blank" rel="noopener noreferrer" class="dock-btn-dark">
+          <svg width="13" height="13" aria-hidden="true">
+            <use href="#i-github" />
+          </svg>
+          <span>View GitHub</span>
+        </a>
+        <button type="button" class="dock-btn-light" id="dock-reach-out-btn">
+          <svg width="13" height="13" aria-hidden="true">
+            <use href="#i-mail" />
+          </svg>
+          <span>Reach out</span>
+        </button>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ==================== SPOTLIGHT ⌘K COMMAND SEARCH (native <dialog>) ==================== -->
+  <dialog id="spotlight-dialog" class="spotlight-dialog" closedby="any"
+    aria-label="Search projects, files, and actions">
+    <div class="spotlight-head">
+      <svg width="18" height="18" aria-hidden="true">
+        <use href="#i-search" />
+      </svg>
+      <label class="visually-hidden" for="spotlight-input">Spotlight search</label>
+      <input id="spotlight-input" type="search" placeholder="Search projects, About, Experience, Skills, GitHub…"
+        autocomplete="off" autofocus>
+      <button type="button" class="spotlight-esc" id="spotlight-close">ESC</button>
+    </div>
+    <ul class="spotlight-list" id="spotlight-list" role="listbox" aria-label="Search results"></ul>
+    <div class="spotlight-foot">
+      <span><kbd>↑</kbd><kbd>↓</kbd> Navigate</span>
+      <span><kbd>Enter</kbd> Open</span>
+      <span><kbd>Esc</kbd> Close</span>
+    </div>
+  </dialog>
+
+  <!-- Toast Feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <noscript>
+    <div
+      style="position:fixed;inset:0;display:grid;place-items:center;background:#090b10;color:#fff;padding:2rem;text-align:center;font-family:system-ui,sans-serif;z-index:9999">
+      <div>
+        <h1>Manoj Pise — Software Developer</h1>
+        <p style="margin-top:.75rem;color:rgba(255,255,255,.7)">Please enable JavaScript to explore the interactive
+          folder portfolio. Email: er.manojpise@gmail.com</p>
+      </div>
+    </div>
+  </noscript>
+</body>
+
+</html>

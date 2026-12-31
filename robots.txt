@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://manojpise.netlify.app/sitemap.xml

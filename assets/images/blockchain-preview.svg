@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg-bc" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="blue-glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#1d4ed8" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" rx="24" fill="url(#bg-bc)"/>
+  <rect x="1" y="1" width="1198" height="698" rx="23" fill="none" stroke="#1f2937" stroke-width="2"/>
+
+  <!-- Top Publication Header Banner -->
+  <rect x="30" y="30" width="1140" height="64" rx="12" fill="#1e293b" fill-opacity="0.6" stroke="#334155" stroke-width="1"/>
+  <rect x="50" y="47" width="160" height="30" rx="6" fill="#3b82f6" fill-opacity="0.2" stroke="#3b82f6" stroke-width="1"/>
+  <text x="62" y="67" font-family="'Roboto Mono', monospace" font-size="12" font-weight="bold" fill="#60a5fa">PEER-REVIEWED</text>
+  <text x="230" y="67" font-family="'Plus Jakarta Sans', sans-serif" font-size="15" font-weight="bold" fill="#f8fafc">International Journal of Data Science and Artificial Intelligence (IJDSAI)</text>
+  <text x="920" y="67" font-family="'Roboto Mono', monospace" font-size="13" fill="#94a3b8">Vol. 02, Issue 06 · Nov 2024</text>
+
+  <!-- Left: Architectural Schema -->
+  <rect x="30" y="115" width="680" height="550" rx="16" fill="#030712" stroke="#1e293b"/>
+  <text x="60" y="155" font-family="'Plus Jakarta Sans', sans-serif" font-size="20" font-weight="bold" fill="#f8fafc">Decentralized Storage &amp; Consensus Architecture</text>
+  <text x="60" y="180" font-family="'Roboto Mono', monospace" font-size="12" fill="#64748b">PEER-TO-PEER DISK RENTAL PROTOCOL WITH IPFS + SHA-256</text>
+
+  <!-- Flow Nodes -->
+  <!-- Client -->
+  <rect x="60" y="220" width="160" height="90" rx="10" fill="#1e293b" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="80" y="250" font-family="'Roboto Mono', monospace" font-size="13" font-weight="bold" fill="#93c5fd">Client / Tenant</text>
+  <text x="80" y="275" font-family="'Roboto Mono', monospace" font-size="11" fill="#94a3b8">Encrypted Shard</text>
+  <text x="80" y="295" font-family="'Roboto Mono', monospace" font-size="10" fill="#38bdf8">SHA-256 Hash</text>
+
+  <!-- Arrow -->
+  <path d="M220 265 L290 265" stroke="#3b82f6" stroke-width="2" stroke-dasharray="4,4"/>
+  <polygon points="295,265 285,260 285,270" fill="#3b82f6"/>
+
+  <!-- REST API Gateway -->
+  <rect x="300" y="220" width="180" height="90" rx="10" fill="#1e293b" stroke="#10b981" stroke-width="1.5"/>
+  <text x="320" y="250" font-family="'Roboto Mono', monospace" font-size="13" font-weight="bold" fill="#6ee7b7">REST API Gateway</text>
+  <text x="320" y="275" font-family="'Roboto Mono', monospace" font-size="11" fill="#94a3b8">Python Backend</text>
+  <text x="320" y="295" font-family="'Roboto Mono', monospace" font-size="10" fill="#10b981">Auth &amp; Validation</text>
+
+  <!-- Arrow -->
+  <path d="M480 265 L550 265" stroke="#10b981" stroke-width="2" stroke-dasharray="4,4"/>
+  <polygon points="555,265 545,260 545,270" fill="#10b981"/>
+
+  <!-- Smart Contracts -->
+  <rect x="560" y="220" width="120" height="90" rx="10" fill="#1e293b" stroke="#8b5cf6" stroke-width="1.5"/>
+  <text x="575" y="250" font-family="'Roboto Mono', monospace" font-size="12" font-weight="bold" fill="#c4b5fd">Smart Contract</text>
+  <text x="575" y="275" font-family="'Roboto Mono', monospace" font-size="11" fill="#94a3b8">Billing &amp; Access</text>
+  <text x="575" y="295" font-family="'Roboto Mono', monospace" font-size="10" fill="#a78bfa">Trustless</text>
+
+  <!-- IPFS Decentralized Swarm -->
+  <rect x="60" y="370" width="620" height="160" rx="12" fill="#0b1329" stroke="#1d4ed8" stroke-width="1"/>
+  <text x="85" y="405" font-family="'Roboto Mono', monospace" font-size="14" font-weight="bold" fill="#60a5fa">IPFS InterPlanetary File System Swarm</text>
+  <text x="85" y="430" font-family="'Roboto Mono', monospace" font-size="12" fill="#94a3b8">Content Addressing CID: QmZtmD2qt8S5NDBS8bUaR3Zz2iW4rM2WdZg3f...</text>
+
+  <!-- Swarm Nodes -->
+  <circle cx="140" cy="480" r="24" fill="#1e293b" stroke="#3b82f6" stroke-width="2"/>
+  <text x="124" y="485" font-family="'Roboto Mono', monospace" font-size="11" fill="#93c5fd">Node1</text>
+  <circle cx="280" cy="480" r="24" fill="#1e293b" stroke="#3b82f6" stroke-width="2"/>
+  <text x="264" y="485" font-family="'Roboto Mono', monospace" font-size="11" fill="#93c5fd">Node2</text>
+  <circle cx="420" cy="480" r="24" fill="#1e293b" stroke="#3b82f6" stroke-width="2"/>
+  <text x="404" y="485" font-family="'Roboto Mono', monospace" font-size="11" fill="#93c5fd">Node3</text>
+  <circle cx="560" cy="480" r="24" fill="#1e293b" stroke="#3b82f6" stroke-width="2"/>
+  <text x="544" y="485" font-family="'Roboto Mono', monospace" font-size="11" fill="#93c5fd">Node4</text>
+  <line x1="164" y1="480" x2="256" y2="480" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="2,2"/>
+  <line x1="304" y1="480" x2="396" y2="480" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="2,2"/>
+  <line x1="444" y1="480" x2="536" y2="480" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="2,2"/>
+
+  <text x="60" y="580" font-family="'Roboto Mono', monospace" font-size="12" fill="#10b981">STATUS: Zero Single Point of Failure | Byzantine Fault Tolerant</text>
+  <text x="60" y="605" font-family="'Roboto Mono', monospace" font-size="12" fill="#94a3b8">Published First Author: Manoj Pise · IJDSAI</text>
+
+  <!-- Right: Paper Abstract & Key Highlights -->
+  <rect x="730" y="115" width="440" height="550" rx="16" fill="#111827" stroke="#1f2937"/>
+  <text x="760" y="160" font-family="'Plus Jakarta Sans', sans-serif" font-size="20" font-weight="bold" fill="#f8fafc">Publication Highlights</text>
+
+  <rect x="760" y="190" width="380" height="95" rx="10" fill="#1e293b" stroke="#334155"/>
+  <text x="780" y="218" font-family="'Roboto Mono', monospace" font-size="13" font-weight="bold" fill="#60a5fa">Trustless Disk Monetization</text>
+  <text x="780" y="242" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#94a3b8">Monetize unused hard drive clusters peer-to-peer</text>
+  <text x="780" y="260" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#94a3b8">without central cloud intermediaries.</text>
+
+  <rect x="760" y="305" width="380" height="95" rx="10" fill="#1e293b" stroke="#334155"/>
+  <text x="780" y="333" font-family="'Roboto Mono', monospace" font-size="13" font-weight="bold" fill="#34d399">SHA-256 Tamper Proofing</text>
+  <text x="780" y="357" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#94a3b8">Cryptographic proof of storage and automated</text>
+  <text x="780" y="375" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#94a3b8">slashing conditions via smart contracts.</text>
+
+  <rect x="760" y="420" width="380" height="95" rx="10" fill="#1e293b" stroke="#334155"/>
+  <text x="780" y="448" font-family="'Roboto Mono', monospace" font-size="13" font-weight="bold" fill="#c084fc">Clean REST API Layer</text>
+  <text x="780" y="472" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#94a3b8">Structured JSON responses, JWT auth, and</text>
+  <text x="780" y="490" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" fill="#94a3b8">transaction validation for client frontends.</text>
+
+  <rect x="760" y="540" width="380" height="100" rx="10" fill="#030712" stroke="#1e293b"/>
+  <text x="780" y="568" font-family="'Roboto Mono', monospace" font-size="12" fill="#64748b">CITATION:</text>
+  <text x="780" y="590" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="500" fill="#e2e8f0">Pise, M. et al. (2024). Blockchain-Based Disk Rental</text>
+  <text x="780" y="608" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="500" fill="#e2e8f0">System using IPFS. IJDSAI, Vol. 02, Issue 06.</text>
+</svg>
